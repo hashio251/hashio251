@@ -23,6 +23,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Generate Rainbow Git Block
+        run: node scripts/rainbow-gitblock.mjs
+
       - name: Commit and push 3D Contribution Graph
         run: |
           git config --global user.name "github-actions[bot]"
