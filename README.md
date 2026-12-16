@@ -154,7 +154,7 @@ WordPress
 
 ### Server / Hosting / DNS
 
-[![My Skills](https://skillicons.dev/icons?i=docker)]
+![My Skills](https://skillicons.dev/icons?i=docker)
 
 Docker `*` / さくらインターネット / お名前.com
 
